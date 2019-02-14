@@ -1,8 +1,7 @@
 #### Sensor
 The sensor is the component that is collecting the data relevant to the entire project. We envision this to be an electricity measurement device of some sort, but currently we are using a light sensor for simplicity.
-#### Back-end (Arduino Nano)
-The Arduino nano is hooked up directly to the sensor and converts the sensor data from analog to digital in order to process it with the Raspberry Pi back-end.
 #### Back-end (Raspberry Pi 3+)
+The Raspberry Pi is hooked up directly to the sensor
 The back-end is written in C++/JavaScript and designed to run on a Raspberry Pi or a similar device.
 Currently the back-end is responsible for:
 - collecting the digital sensor data
@@ -26,5 +25,5 @@ $ npm install
 ```
 Running the front-end server:
 ```sh
-$ npm run dev
+$ node app.js
 ```
