@@ -21,6 +21,7 @@ It currently has the following features:
 
 Installing the front-end server:
 ```sh
+$ cd /src/client/frontend
 $ npm install
 ```
 Running the front-end server:
