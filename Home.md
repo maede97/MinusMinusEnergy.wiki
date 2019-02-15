@@ -6,7 +6,7 @@
 
 **[Project Report](#)**
 
-**[Pitch Presentation](https://github.com/maede97/MinusMinusEnergy/blob/master/doc/presentation/presentationMinusMinusEnergy.pdf)**
+**[Pitch Presentation](doc/presentation/presentationMinusMinusEnergy.pdf)**
 
 # The Team
 **Matthias Busenhart**  
