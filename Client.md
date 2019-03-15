@@ -1,9 +1,10 @@
 #### Sensor
 The sensor is the component that is collecting the data relevant to the entire project. We envision this to be an electricity measurement device of some sort, but currently we are using a light sensor for simplicity.
-#### Back-end (Raspberry Pi 3+)
+
+#### Backend (Raspberry Pi 3+)
 The Raspberry Pi is hooked up directly to the sensor
-The back-end is written in C++/JavaScript and designed to run on a Raspberry Pi or a similar device.
-Currently the back-end is responsible for:
+The backend is written in C++/JavaScript and designed to run on a Raspberry Pi or a similar device.
+Currently the backend is responsible for:
 - collecting the digital sensor data
 - writing the sensor data into a SQLite3 database
 - signing the sensor data
