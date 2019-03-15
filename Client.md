@@ -11,20 +11,16 @@ Currently the back-end is responsible for:
 
 These actions are triggered via various cronjobs.
 
-#### Front-end (JavaScript)
-The front-end is a web interface written in JavaScript that is used by the consumer to interact with the system.
+#### Frontend (JavaScript)
+The frontend is a web interface written in JavaScript that is used by the consumer to interact with the system.
 It currently has the following features:
 - Displaying a consumer's energy usage over a selectable time period
 - Notifying a customer of a new energy invoice
   - The invoice screen features a payment tool (Ethereum integrated)
   - Selection tool: How much of the saved money does the consumer want to give to the reward fond contract?
 
-Installing the front-end server:
+Running the frontend server:
 ```sh
-$ cd /src/client/frontend
 $ npm install
-```
-Running the front-end server:
-```sh
-$ node app.js
+$ npm start
 ```
